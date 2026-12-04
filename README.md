@@ -23,6 +23,7 @@ Contributions welcome. Open a PR with one line per item and a short, honest desc
 - [Temporal](https://temporal.io) - Durable workflow engine for long-running, must-not-fail jobs.
 
 ## AI assistants on your own documents (RAG)
+- [DeedArc Case Assistant](https://deedarc.com/security/) - Searches text and images in documents attached to a signed-in UK property bridging case and opens source passages for review.
 - [LlamaIndex](https://www.llamaindex.ai) - Data framework for connecting LLMs to your documents.
 - [LangChain](https://www.langchain.com) - Framework for building LLM applications and agents.
 - [Haystack](https://haystack.deepset.ai) - Open-source framework for search and RAG pipelines.
