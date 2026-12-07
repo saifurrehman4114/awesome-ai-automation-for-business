@@ -21,6 +21,7 @@ Contributions welcome. Open a PR with one line per item and a short, honest desc
 - [Activepieces](https://www.activepieces.com) - Open-source Zapier alternative.
 - [Windmill](https://www.windmill.dev) - Scripts and workflows for developers, open source.
 - [Temporal](https://temporal.io) - Durable workflow engine for long-running, must-not-fail jobs.
+- [Orkas](https://orkas.ai/use/automate-workspace/?source=gh_kortexauto) - Desktop AI workspace that prepares weekly project updates and owner follow-up files from connected sources for team review.
 
 ## AI assistants on your own documents (RAG)
 - [LlamaIndex](https://www.llamaindex.ai) - Data framework for connecting LLMs to your documents.
