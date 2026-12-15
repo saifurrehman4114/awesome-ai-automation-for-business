@@ -21,6 +21,7 @@ Contributions welcome. Open a PR with one line per item and a short, honest desc
 - [Activepieces](https://www.activepieces.com) - Open-source Zapier alternative.
 - [Windmill](https://www.windmill.dev) - Scripts and workflows for developers, open source.
 - [Temporal](https://temporal.io) - Durable workflow engine for long-running, must-not-fail jobs.
+- [TulipFarm](https://tulipfarm.ai) - Open-source, self-hostable workspace where AI agents work from your business records and run workflows with approval steps.
 
 ## AI assistants on your own documents (RAG)
 - [LlamaIndex](https://www.llamaindex.ai) - Data framework for connecting LLMs to your documents.
