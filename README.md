@@ -21,6 +21,7 @@ Contributions welcome. Open a PR with one line per item and a short, honest desc
 - [Activepieces](https://www.activepieces.com) - Open-source Zapier alternative.
 - [Windmill](https://www.windmill.dev) - Scripts and workflows for developers, open source.
 - [Temporal](https://temporal.io) - Durable workflow engine for long-running, must-not-fail jobs.
+- [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
 
 ## AI assistants on your own documents (RAG)
 - [LlamaIndex](https://www.llamaindex.ai) - Data framework for connecting LLMs to your documents.
