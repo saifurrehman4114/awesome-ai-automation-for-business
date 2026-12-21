@@ -21,6 +21,7 @@ Contributions welcome. Open a PR with one line per item and a short, honest desc
 - [Activepieces](https://www.activepieces.com) - Open-source Zapier alternative.
 - [Windmill](https://www.windmill.dev) - Scripts and workflows for developers, open source.
 - [Temporal](https://temporal.io) - Durable workflow engine for long-running, must-not-fail jobs.
+- [Image task recovery in n8n](https://docs.acedata.cloud/en/integrations/n8n-gpt-image) - Recover a previously submitted product-image job by trace ID before retrying paid generation.
 
 ## AI assistants on your own documents (RAG)
 - [LlamaIndex](https://www.llamaindex.ai) - Data framework for connecting LLMs to your documents.
