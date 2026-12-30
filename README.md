@@ -60,6 +60,7 @@ Contributions welcome. Open a PR with one line per item and a short, honest desc
 - [promptfoo](https://github.com/promptfoo/promptfoo) - Test and compare prompts and models.
 - [Langfuse](https://langfuse.com) - Open-source LLM tracing and observability.
 - [Why AI projects fail](https://kortexlabs.dev/blog/why-ai-projects-fail/) - The demo-data vs real-data gap, and evals as the fix.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare step-level observations across runs of a client automation and inspect changes in reported token usage.
 
 ## Guides: cost, buying and build vs buy
 - [How much it costs to build an AI app](https://kortexlabs.dev/blog/how-much-does-it-cost-to-build-an-ai-app/)
